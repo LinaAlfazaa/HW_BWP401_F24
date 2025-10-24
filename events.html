@@ -58,6 +58,36 @@
           </p>
         </div>
         <div class="row gx-5">
+          <div class="col-12 mb-2">
+            <a class="btn btn-primary mb-1" data-bs-toggle="collapse" href="#collapseExample" role="button"
+              aria-expanded="false" aria-controls="collapseExample">
+              <i class="bi bi-search"></i>
+            </a>
+            <div class="collapse" id="collapseExample">
+              <div class="card card-body">
+                <form>
+                  <div class="mb-3">
+                    <label for="eventName" class="form-label">Event Name</label>
+                    <input type="text" class="form-control" id="eventName">
+                  </div>
+                  <div class="mb-3">
+                    <label for="categorySelect" class="form-label">Category</label>
+                    <select id="categorySelect" class="form-select">
+                      <option>All</option>
+                      <option>Sport</option>
+                      <option>Family</option>
+                      <option>Music</option>
+                      <option>Culture</option>
+                    </select>
+                  </div>
+                  <div class="mb-3 form-check">
+                  </div>
+                  <button type="submit" class="btn btn-primary">Submit</button>
+                  <button type="button" class="btn btn">Reset</button>
+                </form>
+              </div>
+            </div>
+          </div>
           <div class="col-lg-4 mb-5">
             <div class="card h-100 shadow border-0">
               <img class="card-img-top" src="assets/img/sport.png" alt="..." />
